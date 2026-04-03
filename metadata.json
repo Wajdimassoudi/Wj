@@ -1,0 +1,5 @@
+{
+  "name": "wj-news",
+  "description": "A dynamic, multi-language news platform aggregating content from RSS feeds and global APIs in Arabic, English, Persian, and French.",
+  "requestFramePermissions": []
+}
